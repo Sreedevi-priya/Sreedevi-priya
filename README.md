@@ -4,7 +4,7 @@
        width="100%"
        alt="Sreedevi Priya - Cyber Profile"/>
 </div>
-# `$ whoami — Sreedevi Priya`
+
 
 ### `COMPUTER SCIENCE STUDENT` // `AI` · `ROBOTICS` · `SOFTWARE`
 
