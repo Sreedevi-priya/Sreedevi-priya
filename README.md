@@ -1,16 +1,9 @@
 
 <div align="center">
-  <img src="assets/cyber-elegance-banner.png" width="100%" alt="Cyber Elegance Banner"/>
+  <img src="assets/sreedevi-purple-blinking-status-dots.gif"
+       width="100%"
+       alt="Sreedevi Priya - Cyber Profile"/>
 </div>
-
-<div align="center">
-
-```text
-╔══════════════════════════════════════════════════════════════╗
-║  MATRIX // PROFILE                              SIGNAL: ONLINE ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
 # `$ whoami — Sreedevi Priya`
 
 ### `COMPUTER SCIENCE STUDENT` // `AI` · `ROBOTICS` · `SOFTWARE`
